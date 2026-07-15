@@ -15,6 +15,8 @@ public class AppDependentMethods implements ObjectLocators {
      ******************************************************************/
     public static boolean navigateURL(WebDriver oBrowser, String strURL){
         try{
+
+
             oBrowser.navigate().to(strURL);
             Thread.sleep(2000);
             return AppIndependentMethods.verifyText(oBrowser, obj_LoginPage_Header, "Text", "Please identify yourself");
